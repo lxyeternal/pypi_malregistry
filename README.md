@@ -1384,6 +1384,9 @@ Add 500 new malicious packages.
 ### 3 Sept. 2026
 Add 78 new malicious packages.
 
+### 11 Nov. 2026
+Add 413 new malicious packages.
+
 
 ## Contact
 
